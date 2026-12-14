@@ -1,9 +1,9 @@
 {
-  "versionCode": 805,
-  "versionName": "0.8.5",
-  "apkUrl": "https://raw.githubusercontent.com/vseancn/workout-planner-updates/main/self-practice-v0.8.5.apk",
-  "sha256": "5fb2542030c9b8800b95891d2c3514d3d025e1999ef7a01867b5f4352c615255",
-  "changelog": "金字塔训练6个动作内置极简示范动图（14帧循环、跟练页左侧显示）；动作组之间新增上移/下移自定义排序；数据库迁移 v2→v3，备份兼容旧格式。",
+  "versionCode": 900,
+  "versionName": "0.9.0",
+  "apkUrl": "https://raw.githubusercontent.com/vseancn/workout-planner-updates/main/self-practice-v0.9.0.apk",
+  "sha256": "1bded1b56d091ed1169324f9b5746e1e61e446aa40cb854d12eed0780e68f858",
+  "changelog": "跟练页示例图只保留上方一处（有内置动图的动作播 GIF，无图回退简笔画）；注意事项全显免滑动；计次动作按 2 秒/个折算时长自动倒计时推进，去掉手动 +1；新增内置动感背景节拍与最后 5 秒中文读秒，可在设置里独立开关。",
   "minSupportedCode": 9,
   "force": false
 }
