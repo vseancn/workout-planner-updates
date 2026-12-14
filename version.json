@@ -1,0 +1,9 @@
+{
+  "versionCode": 8,
+  "versionName": "0.8.0",
+  "apkUrl": "https://raw.githubusercontent.com/vseancn/workout-planner-updates/main/app-debug.apk",
+  "sha256": "c74538c299f5ed50a56af7a99e8f0fde9171267c91630b1c3f47269ef080b418",
+  "changelog": "双主题(跟随系统/日间/夜间)、高对比新建按钮、今日页7天日期条与非今天只读、展开动作与次数、非训练日备注标签",
+  "minSupportedCode": 7,
+  "force": false
+}
