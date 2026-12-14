@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8.0",
+  "versionCode": 9,
+  "versionName": "0.8.1",
   "apkUrl": "https://raw.githubusercontent.com/vseancn/workout-planner-updates/main/app-debug.apk",
-  "sha256": "c74538c299f5ed50a56af7a99e8f0fde9171267c91630b1c3f47269ef080b418",
-  "changelog": "双主题(跟随系统/日间/夜间)、高对比新建按钮、今日页7天日期条与非今天只读、展开动作与次数、非训练日备注标签",
+  "sha256": "cafdeeedbd1eced7c22b0280d6d19a69badc0c09980e2e60ddb216ffa9f4977b",
+  "changelog": "更名为「自练」、哑铃图标随系统深浅色切换、提醒改为多重闹钟+漏发兜底补发、电池豁免一键申请、华为启动管理直达、提醒诊断与1分钟实测",
   "minSupportedCode": 7,
   "force": false
 }
