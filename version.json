@@ -1,9 +1,9 @@
 {
-  "versionCode": 900,
-  "versionName": "0.9.0",
-  "apkUrl": "https://raw.githubusercontent.com/vseancn/workout-planner-updates/main/self-practice-v0.9.0.apk",
-  "sha256": "1bded1b56d091ed1169324f9b5746e1e61e446aa40cb854d12eed0780e68f858",
-  "changelog": "跟练页示例图只保留上方一处（有内置动图的动作播 GIF，无图回退简笔画）；注意事项全显免滑动；计次动作按 2 秒/个折算时长自动倒计时推进，去掉手动 +1；新增内置动感背景节拍与最后 5 秒中文读秒，可在设置里独立开关。",
+  "versionCode": 901,
+  "versionName": "0.9.1",
+  "apkUrl": "https://raw.githubusercontent.com/vseancn/workout-planner-updates/main/self-practice-v0.9.1.apk",
+  "sha256": "97a649f72134133cd2a398804c2630ed0f1b5c4b59e754a669618fc8ad75b0ec",
+  "changelog": "修复跟练秒过：播放时长改按动作组里的实际数值计算（秒数优先，其次个数×2秒），参数缺失时回退到动作库默认值，仍缺失则固定 30 秒；动作组列表对缺失参数标红提示；新增动作时按类型自动清理另一项参数。",
   "minSupportedCode": 9,
   "force": false
 }
