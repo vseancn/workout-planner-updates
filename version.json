@@ -1,9 +1,9 @@
 {
-  "versionCode": 803,
-  "versionName": "0.8.3",
-  "apkUrl": "https://raw.githubusercontent.com/vseancn/workout-planner-updates/main/self-practice-v0.8.3.apk",
-  "sha256": "ac8fb9939162f1ac8004e322e304f9c892fcdfd3288a7d4f46c4498edb06400f",
-  "changelog": "新增预置动作组模板「金字塔训练」：俯卧撑20 / 深蹲30 / 登山跑40 / 开合跳50 / 高抬腿60 / 平板支撑120秒，各 1 组、间隔 5 秒。动作组页与周计划页的预置模板增至 5 套。",
+  "versionCode": 804,
+  "versionName": "0.8.4",
+  "apkUrl": "https://raw.githubusercontent.com/vseancn/workout-planner-updates/main/self-practice-v0.8.4.apk",
+  "sha256": "5f9617eecb1bcb757d16781eaa232557888ea79cd062f2226a687804984fdf10",
+  "changelog": "新增羽毛球专项 17 个内置动作与 3 套预置模板（羽毛球A下肢变向 / B上肢护肩 / C灵敏手法，进阶版、各动作组间与过渡间隔已按清单设定）；内置动作库增至 30 个；介绍语加入「自练到自恋」。",
   "minSupportedCode": 9,
   "force": false
 }
