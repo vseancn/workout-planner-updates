@@ -1,9 +1,9 @@
 {
-  "versionCode": 804,
-  "versionName": "0.8.4",
-  "apkUrl": "https://raw.githubusercontent.com/vseancn/workout-planner-updates/main/self-practice-v0.8.4.apk",
-  "sha256": "5f9617eecb1bcb757d16781eaa232557888ea79cd062f2226a687804984fdf10",
-  "changelog": "新增羽毛球专项 17 个内置动作与 3 套预置模板（羽毛球A下肢变向 / B上肢护肩 / C灵敏手法，进阶版、各动作组间与过渡间隔已按清单设定）；内置动作库增至 30 个；介绍语加入「自练到自恋」。",
+  "versionCode": 805,
+  "versionName": "0.8.5",
+  "apkUrl": "https://raw.githubusercontent.com/vseancn/workout-planner-updates/main/self-practice-v0.8.5.apk",
+  "sha256": "5fb2542030c9b8800b95891d2c3514d3d025e1999ef7a01867b5f4352c615255",
+  "changelog": "金字塔训练6个动作内置极简示范动图（14帧循环、跟练页左侧显示）；动作组之间新增上移/下移自定义排序；数据库迁移 v2→v3，备份兼容旧格式。",
   "minSupportedCode": 9,
   "force": false
 }
