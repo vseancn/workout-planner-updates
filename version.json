@@ -1,9 +1,9 @@
 {
-  "versionCode": 802,
-  "versionName": "0.8.2",
-  "apkUrl": "https://raw.githubusercontent.com/vseancn/workout-planner-updates/main/self-practice-v0.8.2.apk",
-  "sha256": "720e14a33da322b1b9e772f4fb368e3445167c679bd8fb0ecdca5b2b784391cb",
-  "changelog": "落地命名与版本号规范：安装包与发布物统一为 self-practice + 版本号；内部编号由版本号自动换算（0.8.2 → 802），后续改版本号只需改一处。",
+  "versionCode": 803,
+  "versionName": "0.8.3",
+  "apkUrl": "https://raw.githubusercontent.com/vseancn/workout-planner-updates/main/self-practice-v0.8.3.apk",
+  "sha256": "ac8fb9939162f1ac8004e322e304f9c892fcdfd3288a7d4f46c4498edb06400f",
+  "changelog": "新增预置动作组模板「金字塔训练」：俯卧撑20 / 深蹲30 / 登山跑40 / 开合跳50 / 高抬腿60 / 平板支撑120秒，各 1 组、间隔 5 秒。动作组页与周计划页的预置模板增至 5 套。",
   "minSupportedCode": 9,
   "force": false
 }
